@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quicksand", sans-serif;
+}
+
+
+body {
+    display: flex;
+    position: relative;
+    width: 100%;
+    background: #BDF2D5;
+}
+
+.card {
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.card .layoutCard {
+    background-color: white;
+    padding: 2rem;
+    width: 50rem;
+    border-radius: 10px;
+}
+
+
+
+.card .layoutCard form {
+    display: flex;
+    flex-direction: column;
+    line-height: 2rem;
+}
+
+.card .layoutCard form .error {
+    color: red;
+    font-weight: bold;
+}
+
+.card .layoutCard form .input {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.card .layoutCard form .input .field {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.card .layoutCard form input {
+    padding: 12px 12px;
+    border-radius: 3px 3px;
+    border: 2px solid gray;
+}
+
+.card .layoutCard form input.error {
+    padding: 12px 12px;
+    border-radius: 3px 3px;
+    border: 2px solid red;
+}
+
+.card .layoutCard form input:focus {
+    padding: 12px 12px;
+    border-radius: 3px 3px;
+    border: 2px solid #1F6F5F;
+    color: #1F6F5F;
+    font-weight: bold;
+    outline: none;
+}
+
+.card .layoutCard form .inputQuery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.card .layoutCard form .inputQuery .fieldQuery {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    padding: 1rem;
+    border-radius: 5px;
+    border: 2px solid gray;
+}
+
+.card .layoutCard form .inputQuery .fieldQuery.error {
+    border: 2px solid red;
+}
+
+
+.card .layoutCard form .inputQuery .fieldQuery:has(input:checked) {
+    border: 2px solid #1F6F5F;
+    background: #dcebd1;
+    accent-color: green;
+}
+
+.card .layoutCard textarea {
+    border: 2px solid gray;
+    border-radius: 5px;
+    padding: 12px 12px;
+}
+
+.card .layoutCard textarea.error {
+    border: 2px solid red;
+    border-radius: 5px;
+    padding: 12px 12px;
+}
+
+.card .layoutCard textarea:focus {
+    border: 2px solid #1F6F5F;
+    border-radius: 5px;
+    padding: 12px 12px;
+    outline: none;
+    font-weight: bold;
+    color: #1F6F5F;
+}
+
+.card .layoutChecbox {
+    display: flex;
+    flex-direction: row;
+    gap: 0.6rem;
+}
+
+
+
+.card .layoutChecbox:has(input:checked) {
+    accent-color: green;
+}
+
+.card .layoutChecbox label {
+    font-weight: bold;
+    color: #024437;
+}
+
+.card form .btn-submit {
+    margin-top: 12px;
+    background-color: #1F6F5F;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    padding: 1rem;
+    cursor: pointer;
+}
+
+@media(max-width : 660px) {
+
+    .card .layoutCard {
+        background-color: white;
+        padding: 2rem;
+        width: 20rem;
+        border-radius: 10px;
+    }
+
+    .card .layoutCard form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card .layoutCard form .input {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .card .layoutCard form .inputQuery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .card .layoutCard textarea {
+        border: 2px solid gray;
+        border-radius: 5px;
+        padding: 12px 12px;
+        box-sizing: border-box;
+        height: 15rem;
+    }
+
+    .card .layoutChecbox {
+        display: flex;
+        flex-direction: row;
+        gap: 0.6rem;
+        font-size: 0.9rem;
+    }
+
+    .card .layoutCard form .error {
+        color: red;
+        font-weight: bold;
+    }
+
+}

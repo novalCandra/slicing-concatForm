@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/favicon-32x32.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Card -->
+    <div class="card">
+        <div class="layoutCard">
+            <form id="form">
+                <!-- judul -->
+                <div class="heading">
+                    <h2 class="judul-card">Contact Us</h2>
+                </div>
+                <!-- end judul -->
+                <!-- inout -->
+                <div class="input">
+                    <div class="field">
+                        <label for="">First name</label>
+                        <input type="text" name="first_name" id="first_name" placeholder="Enter your First name">
+                        <p class="error" id="errorFirstName"></p>
+                    </div>
+                    <div class="field">
+                        <label for="">Last name</label>
+                        <input type="text" name="last_name" id="last_name" placeholder="Enter your Last name">
+                        <p class="error" id="errorLastName"></p>
+                    </div>
+                </div>
+                <!-- </div> -->
+                <!-- </div> -->
+                <label for="">Email Adress</label>
+                <input type="email" name="email" id="email" placeholder="Enter your Email">
+                <p class="error" id="errorEmail"></p>
+                <label for="">Query Type</label>
+                <div class="inputQuery">
+                    <div class="fieldQuery" id="fieldRadioGeneral">
+                        <input type="radio" name="chexbox" id="general"><label for="">General Enquiry</label>
+                    </div>
+                    <div class="fieldQuery" id="fieldRadioSupport">
+                        <input type="radio" name="chexbox" id="support">
+                        <label for="">Support Request</label>
+                    </div>
+                </div>
+                <p class="error" id="errorQuery"></p>
+                <label for="">Message</label>
+                <textarea name="message" id="message" rows="5"></textarea>
+                <p class="error" id="errorMessage"></p>
+                <!-- Chexbox -->
+                <div class="layoutChecbox">
+                    <input type="checkbox" name="done" id="done"><label for="">I consent being contacted by team</label>
+                </div>
+                <p class="error" id="errorMessageChexbox"></p>
+                <button class="btn-submit" type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+    <!-- end Card -->
+    <script src="main.js"></script>
+</body>
+
+</html>
